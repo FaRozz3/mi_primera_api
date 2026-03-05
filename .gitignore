@@ -1,0 +1,12 @@
+# Entorno virtual
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Base de datos local (nunca se sube la data)
+*.db
+
+# Archivos de sistema y logs
+.DS_Store
+*.log
